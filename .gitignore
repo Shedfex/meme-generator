@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.git/
+*.pyc
+dokazi/
+Porocilo.pdf
+porocilo.py
